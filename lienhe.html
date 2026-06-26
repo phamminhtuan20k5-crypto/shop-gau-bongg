@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Teddy Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">
+                <img src="images/logogo.jpg" alt="Logo" height="40" class="d-inline-block align-text-top me-2 rounded-circle">
+                Teddy Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="danhmuc.html">Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chitiet.html">Chi tiết</a></li>
+                    <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ hàng</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="dangky.html"><i class="fa-solid fa-user-plus"></i> Đăng ký</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h2 class="fw-bold text-center text-danger mb-5">LIÊN HỆ VỚI TEDDY SHOP</h2>
+        
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm">
+                    <h5 class="fw-bold mb-3 text-dark">Gửi Thắc Mắc Cho Chúng Tôi</h5>
+                    <form onsubmit="alert('Cám ơn bạn, thông tin liên hệ đã được gửi đi!'); return false;">
+                        <div class="mb-3">
+                            <label class="form-label">Họ và tên</label>
+                            <input type="text" class="form-control" required placeholder="Nguyễn Văn A">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Số điện thoại</label>
+                            <input type="tel" class="form-control" required placeholder="090xxxxxxx">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Nội dung tin nhắn</label>
+                            <textarea class="form-control" rows="4" required placeholder="Nhập nội dung bạn cần hỗ trợ..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger fw-bold"><i class="fa-solid fa-paper-plane"></i> GỬI LIÊN HỆ</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <h5 class="fw-bold mb-3 text-dark">Thông Tin Cửa Hàng</h5>
+                    <p><i class="fa-solid fa-location-dot text-danger me-2"></i> <strong>Địa chỉ:</strong> Đường 3/2, Phường 11, Thành phố Vũng Tàu</p>
+                    <p><i class="fa-solid fa-phone text-danger me-2"></i> <strong>Hotline:</strong> 0123.456.789</p>
+                    <p><i class="fa-solid fa-envelope text-danger me-2"></i> <strong>Email:</strong> support@teddyshop.vn</p>
+                    
+                    <div class="ratio ratio-4x3 mt-3 rounded overflow-hidden shadow-sm">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.1385412854374!2d107.13508687584144!3d10.330815167232235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31756fa47701fc35%3A0xe5f9b45610ecbf87!2zVHLGsOG7nW5nIENhbyDEkeG6s25nIEvhu7kgdGh14bqtdCBDw7RuZyBuZ2jhu4cgQsOgIFLhu4thIC0gVsWpbmcgVMOgdSAoQ8ahIHPhu58gMSk!5e0!3m2!1svi!2svn!4v1700000000000!5m2!1svi!2svn" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+        <div class="container text-center text-md-start">
+            <p class="text-center mb-0"><small>&copy; 2026 Đồ án Thiết kế Web MĐ16 - Trường CĐ Kỹ thuật Công nghệ BR-VT.</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

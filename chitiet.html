@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Teddy Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">
+                <img src="images/logogo.jpg" alt="Logo" height="40" class="d-inline-block align-text-top me-2 rounded-circle">
+                Teddy Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="danhmuc.html">Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="chitiet.html">Chi tiết</a></li>
+                    <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ hàng</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="dangky.html"><i class="fa-solid fa-user-plus"></i> Đăng ký</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row g-5">
+            <div class="col-md-6">
+                <div class="bg-white p-3 rounded shadow-sm text-center">
+                    <img src="images/gau-cappybara-chaymui.jpg" class="img-fluid rounded mb-3" alt="Gấu Capybara lớn" id="main-img">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <h2 class="fw-bold text-dark">Gấu Bông Capybara Chảy Mũi Đáng Yêu</h2>
+                <p class="text-muted">Mã sản phẩm: GB-CAPY-01</p>
+                <h3 class="text-danger fw-bold my-3">250.000 đ</h3>
+                
+                <p class="border-top border-bottom py-3">
+                    Gấu bông Capybara biện hộ (Chuột lang nước) đang là dòng gấu bông hot nhất hiện nay. Sản phẩm được làm từ chất liệu vải nhung co giãn 4 chiều siêu mềm mịn, bông gòn trắng tinh khiết 100% không lo rụng lông, an toàn tuyệt đối cho sức khỏe.
+                </p>
+
+                <div class="mb-4">
+                    <label class="fw-bold me-3">Kích thước:</label>
+                    <div class="btn-group" role="group">
+                        <input type="radio" class="btn-check" name="size" id="size1" checked>
+                        <label class="btn btn-outline-danger btn-sm" for="size1">30 cm</label>
+                        <input type="radio" class="btn-check" name="size" id="size2">
+                        <label class="btn btn-outline-danger btn-sm" for="size2">40 cm</label>
+                        <input type="radio" class="btn-check" name="size" id="size3">
+                        <label class="btn btn-outline-danger btn-sm" for="size3">50 cm</label>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3">
+                    <a href="giohang.html" class="btn btn-danger btn-lg px-4 fw-bold"><i class="fa-solid fa-cart-plus"></i> THÊM VÀO GIỎ HÀNG</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <h4 class="fw-bold text-danger border-bottom pb-2 mb-3">VIDEO TRỰC QUAN SẢN PHẨM</h4>
+                <div class="ratio ratio-169 mx-auto shadow rounded overflow-hidden" style="max-width: 800px;">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video Gấu Bông" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+        <div class="container text-center text-md-start">
+            <p class="text-center mb-0"><small>&copy; 2026 Đồ án Thiết kế Web MĐ16 - Trường CĐ Kỹ thuật Công nghệ BR-VT.</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

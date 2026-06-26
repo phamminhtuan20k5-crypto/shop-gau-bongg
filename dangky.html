@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký Thành Viên - Teddy Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS bổ sung riêng cho trang đăng ký để giao diện đẹp hơn */
+        .register-container {
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.1);
+            overflow: hidden;
+        }
+        .register-sidebar {
+            background: linear-gradient(135deg, #ff758f, #ff4d6d);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        .error-message {
+            color: #dc3545;
+            font-size: 0.85rem;
+            margin-top: 4px;
+            display: none; /* Ẩn mặc định, chỉ hiện khi có lỗi */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">
+                <img src="logogo.jpg" alt="Logo" height="40" class="d-inline-block align-text-top me-2 rounded-circle">
+                Teddy Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="danhmuc.html">Sản phẩm</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chitiet.html">Chi tiết</a></li>
+                    <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ hàng</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link active text-primary" href="dangky.html"><i class="fa-solid fa-user-plus"></i> Đăng ký</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row register-container mx-auto" style="max-width: 900px;">
+            
+            <div class="col-md-5 register-sidebar text-center d-none d-md-flex">
+                <img src="images/gau-tholobby.jpg" alt="Gấu bông trang trí" class="img-fluid rounded-circle mb-3 shadow" style="width: 150px; height: 150px; object-fit: cover;">
+                <h3>Chào Mừng Bạn!</h3>
+                <p class="px-3">Đăng ký thành viên để nhận ngay voucher giảm giá 10% và hàng loạt ưu đãi hấp dẫn từ thế giới gấu bông.</p>
+            </div>
+
+            <div class="col-md-7 p-4 p-md-5">
+                <h2 class="fw-bold text-danger mb-4"><i class="fa-solid fa-pen-to-square"></i> ĐĂNG KÝ TÀI KHOẢN</h2>
+                
+                <form id="registerForm" onsubmit="return validateForm(event)">
+                    
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label fw-semibold">Họ và tên</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+                            <input type="text" class="form-control" id="fullName" placeholder="Nhập họ và tên của bạn">
+                        </div>
+                        <div id="fullNameError" class="error-message">Họ và tên không được để trống!</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold">Địa chỉ Email</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-envelope"></i></span>
+                            <input type="text" class="form-control" id="email" placeholder="viethung@example.com">
+                        </div>
+                        <div id="emailError" class="error-message">Email không hợp lệ (Phải chứa ký tự @ và tên miền)!</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="phone" class="form-label fw-semibold">Số điện thoại</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                            <input type="text" class="form-control" id="phone" placeholder="Nhập số điện thoại">
+                        </div>
+                        <div id="phoneError" class="error-message">Số điện thoại phải là số và có độ dài từ 10 chữ số!</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="password" class="form-label fw-semibold">Mật khẩu</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-lock"></i></span>
+                            <input type="password" class="form-control" id="password" placeholder="Tối thiểu 6 ký tự">
+                        </div>
+                        <div id="passwordError" class="error-message">Mật khẩu phải từ 6 ký tự trở lên!</div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="confirmPassword" class="form-label fw-semibold">Xác nhận mật khẩu</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-key"></i></span>
+                            <input type="password" class="form-control" id="confirmPassword" placeholder="Nhập lại mật khẩu">
+                        </div>
+                        <div id="confirmPasswordError" class="error-message">Mật khẩu xác nhận không trùng khớp!</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-danger w-100 fw-bold py-2 shadow-sm">
+                        <i class="fa-solid fa-user-plus"></i> HOÀN TẤT ĐĂNG KÝ
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5 class="text-uppercase fw-bold text-warning">Teddy Shop Vũng Tàu</h5>
+                    <p>Chuyên cung cấp gấu bông cao cấp, quà tặng sinh nhật ý nghĩa, giao hàng toàn quốc.</p>
+                </div>
+                <div class="col-md-6 mb-3 text-md-end">
+                    <h5 class="text-uppercase fw-bold text-warning">Liên Hệ</h5>
+                    <p><i class="fa-solid fa-location-dot"></i> Đường 3/2, TP. Vũng Tàu</p>
+                    <p><i class="fa-solid fa-phone"></i> 0123.456.789</p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <small>&copy; 2026 Đồ án Thiết kế Web MĐ16 - Trường CĐ Kỹ thuật Công nghệ BR-VT.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function validateForm(event) {
+            // Ngăn chặn form tải lại trang khi bấm submit để xử lý kiểm tra trước
+            event.preventDefault();
+
+            // Lấy dữ liệu từ các ô input
+            let fullName = document.getElementById("fullName").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let password = document.getElementById("password").value;
+            let confirmPassword = document.getElementById("confirmPassword").value;
+
+            // Biến đánh dấu form có hợp lệ hay không
+            let isValid = true;
+
+            // 1. Kiểm tra Họ và tên
+            if (fullName === "") {
+                document.getElementById("fullNameError").style.display = "block";
+                isValid = false;
+            } else {
+                document.getElementById("fullNameError").style.display = "none";
+            }
+
+            // 2. Kiểm tra Email bằng biểu thức chính quy (Regex)
+            let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                document.getElementById("emailError").style.display = "block";
+                isValid = false;
+            } else {
+                document.getElementById("emailError").style.display = "none";
+            }
+
+            // 3. Kiểm tra Số điện thoại (Chỉ nhận số và từ 10 ký tự trở lên)
+            let phonePattern = /^[0-9]{10,}$/;
+            if (!phonePattern.test(phone)) {
+                document.getElementById("phoneError").style.display = "block";
+                isValid = false;
+            } else {
+                document.getElementById("phoneError").style.display = "none";
+            }
+
+            // 4. Kiểm tra Mật khẩu (Ít nhất 6 ký tự)
+            if (password.length < 6) {
+                document.getElementById("passwordError").style.display = "block";
+                isValid = false;
+            } else {
+                document.getElementById("passwordError").style.display = "none";
+            }
+
+            // 5. Kiểm tra Xác nhận mật khẩu
+            if (confirmPassword !== password || confirmPassword === "") {
+                document.getElementById("confirmPasswordError").style.display = "block";
+                isValid = false;
+            } else {
+                document.getElementById("confirmPasswordError").style.display = "none";
+            }
+
+            // Nếu tất cả hợp lệ, thông báo đăng ký thành công cho người dùng
+            if (isValid) {
+                alert("Chúc mừng thành viên mới! Bạn đã đăng ký tài khoản Teddy Shop thành công.");
+                // Sau khi nhấn OK, bạn có thể chuyển hướng người dùng về trang chủ
+                window.location.href = "index.html";
+            }
+
+            return isValid;
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

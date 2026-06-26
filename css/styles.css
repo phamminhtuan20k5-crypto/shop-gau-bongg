@@ -1,0 +1,61 @@
+/* Định dạng chung cho toàn trang web */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f5; /* Màu nền hồng siêu nhạt tạo cảm giác ấm áp */
+    color: #333;
+}
+
+/* Tùy chỉnh màu sắc Menu */
+.navbar {
+    background-color: #ffffff !important;
+}
+
+.navbar-brand, .nav-link.active {
+    color: #ff4d6d !important; /* Màu hồng đậm đặc trưng thương hiệu */
+}
+
+.nav-link:hover {
+    color: #ff758f !important;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng zoom nhẹ và đổ bóng khi hover qua thẻ sản phẩm (Giúp giao diện chuyên nghiệp) */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 77, 109, 0.15) !important;
+}
+
+/* Định dạng ảnh sản phẩm đồng nhất */
+.product-card img {
+    width: 100%;       /* Ép chiều ngang ảnh tràn đầy thẻ card */
+    height: 280px;     /* Cố định chiều cao chung cho tất cả các ảnh */
+    object-fit: cover; /* QUAN TRỌNG: Giúp ảnh tự cắt cúp vừa khung mà không bị bóp méo hình con gấu */
+    background-color: #fff; /* Tạo nền trắng phía sau nếu ảnh bị hụt */
+}
+
+/* Định dạng nút bấm */
+.btn-danger {
+    background-color: #ff4d6d;
+    border-color: #ff4d6d;
+}
+
+.btn-danger:hover {
+    background-color: #c9184a;
+    border-color: #c9184a;
+}
+
+.btn-outline-danger {
+    color: #ff4d6d;
+    border-color: #ff4d6d;
+}
+
+.btn-outline-danger:hover {
+    background-color: #ff4d6d;
+    color: #fff;
+}
